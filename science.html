@@ -896,6 +896,83 @@ nav.links a[aria-current]:after{transform:scaleX(1)}
 .pb .pv{font:400 clamp(20px,1.7vw,26px)/1.1 IS;color:var(--iv);letter-spacing:-.01em;white-space:nowrap}
 .pb .pv em{color:#DCC08A}
 @media (max-width:1000px){.pb-in{grid-template-columns:1fr 1fr}.pb{padding:20px 0 20px 16px;gap:10px}.pb:nth-child(odd){border-left:0;padding-left:0}.pb:nth-child(n+3){border-top:1px solid rgba(243,239,231,.1)}.pb .pv{font-size:19px;white-space:normal}}
+
+.nums-hint{display:none}
+/* =====================================================================
+   PHONE EDITION — designed for a 360–430px screen first
+   ===================================================================== */
+@media (max-width:700px){
+ :root{--pad:22px}
+ body{font-size:16px}
+ .sec{padding:96px 0}
+ .head{margin-bottom:40px}
+ .head .mono,.nums-l .mono{font-size:10.5px;letter-spacing:.2em}
+ .head h2,.sec h2{font-size:clamp(42px,11.6vw,50px)!important;line-height:.98!important;letter-spacing:-.025em}
+
+ /* hero: one screen — photo, headline, two thumb-sized actions */
+ .hero.hero-full{padding-top:64px;min-height:100svh;display:flex;flex-direction:column}
+ .hero.hero-full{align-items:stretch}
+ .hero-bg{height:50svh;min-height:330px;flex:none;width:100%}
+ .hero-bg img{object-position:16% 44%}
+ .hero-bg:after{background:linear-gradient(0deg,var(--night) 0%,rgba(21,20,16,.55) 22%,rgba(21,20,16,0) 48%)}
+ .hero-in{flex:1;display:flex;align-items:flex-end;padding:0 var(--pad) max(26px,env(safe-area-inset-bottom))!important;margin-top:-34px}
+ .hero.hero-full .l{width:100%}
+ .hero.hero-full .eyebrow{font-size:10px;letter-spacing:.2em;gap:14px}
+ .hero.hero-full h1{font-size:clamp(40px,11vw,46px)!important;line-height:.96!important;margin:16px 0 16px;letter-spacing:-.02em}
+ .hero.hero-full h1 em{display:block}
+ .hero.hero-full p.lede{font-size:15.5px;line-height:1.5;max-width:340px;color:rgba(243,239,231,.8)}
+ .hero.hero-full .pm{display:none}
+ .hero.hero-full .acts{display:grid;grid-template-columns:1fr;gap:14px;margin-top:24px}
+ .hero.hero-full .acts .btn{width:100%;height:54px;justify-content:center;display:flex;align-items:center;letter-spacing:.16em}
+ .hero.hero-full .acts a.u{justify-self:center;font-size:13px;letter-spacing:.04em}
+
+ /* facts band under the hero */
+ .pb{padding:18px 0 18px 14px}
+ .pb .pk{display:none}
+ .pb .pv{font-size:18px}
+
+ /* molecule: diagram smaller, facts as a tidy ledger */
+ .mol .diagram{width:100%;max-width:320px;aspect-ratio:1/1;margin:0 auto 8px}
+
+ /* numbers: a swipeable deck with the next card peeking */
+ .nums{margin:0;gap:28px}
+ .nums-l h3{font-size:clamp(36px,10vw,42px)}
+ .nums-src{display:none}
+ .nums-r{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * var(--pad));padding:0 var(--pad) 4px;scroll-padding:0 var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .nums-r::-webkit-scrollbar{display:none}
+ .nc{flex:0 0 82%;scroll-snap-align:start;min-height:300px;padding:28px 24px 26px}
+ .nc .ni{left:24px;top:22px}
+ .nc b{font-size:clamp(46px,13vw,56px)}
+ .nc p{font-size:15px}
+ .nums-hint{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font:400 10px PM;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+ .nums-hint i{flex:1;height:1px;background:var(--line);margin:0 14px;position:relative;overflow:hidden}
+ .nums-hint i b{position:absolute;left:0;top:0;bottom:0;width:20%;background:var(--ink);transition:transform .2s linear}
+
+ /* ritual */
+ .ritual2 .r2-step{gap:18px}
+
+ /* shop: product first, then the choice, all within reach */
+ .buy .ph.shop-ph{height:56svh;min-height:360px;max-height:520px}
+ .buy .tx{padding:44px var(--pad) 72px}
+ .buy .tx h2{font-size:44px!important}
+ .opt{padding:18px 16px!important}
+
+ /* finale */
+ #join .cta h2{font-size:clamp(50px,14vw,60px)!important}
+ #join .cta .btn{height:54px;min-width:200px;display:inline-flex;align-items:center;justify-content:center}
+
+ /* footer: two quiet columns */
+ footer .g{grid-template-columns:1fr 1fr!important;gap:36px 20px!important}
+ footer .g>div:first-child{grid-column:1/-1}
+ footer .legal p{font-size:11px;line-height:1.7}
+
+ /* sticky bar: dark glass, gold price, safe area */
+ #bar{background:rgba(18,17,16,.9);border-top:1px solid rgba(201,169,110,.35);color:var(--iv);padding:12px var(--pad) max(12px,env(safe-area-inset-bottom))}
+ #bar .p b{color:#DCC08A;font-size:24px}
+ #bar .p s{color:rgba(243,239,231,.45)}
+ #bar .p div{color:rgba(243,239,231,.6)}
+ #bar .btn{background:var(--iv);color:var(--ink);border-color:var(--iv);height:48px;padding:0 26px}
+}
 </style>
 </head>
 <body class="sci">
