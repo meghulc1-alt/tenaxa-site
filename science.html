@@ -1032,6 +1032,44 @@ main .btn:hover,#bar .btn:hover,#dr .btn:hover,#mn .btn:hover,.s-cta .btn:hover,
 .s-iron .not{border-color:rgba(243,239,231,.25)!important}
 .s-row .mono,.s-list li:before{color:var(--ink2)!important}
 .s-list a:hover{color:var(--ink)!important}
+/* statement: more context */
+.st-g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(40px,6vw,110px);align-items:end}
+.st-r{padding-bottom:clamp(8px,1.4vw,24px)}
+.statement .sub{max-width:none}
+.st-cmp{margin-top:clamp(28px,3vw,44px);border-top:1px solid rgba(243,239,231,.22)}
+.st-cmp div{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:18px 0;border-bottom:1px solid rgba(243,239,231,.12)}
+.st-cmp dt{font:400 10.5px/1.6 PM;letter-spacing:.16em;text-transform:uppercase;color:rgba(243,239,231,.62);padding-top:3px}
+.st-cmp dd{font:300 15.5px/1.55 IT;color:rgba(243,239,231,.86)}
+.st-note{margin-top:22px;font:400 13.5px/1.5 IT;color:rgba(243,239,231,.6)}
+/* numbers: cards on laptop, swipe deck on phone */
+.nc .nt{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);margin-bottom:18px}
+.nc.night .nt{color:rgba(243,239,231,.6)}
+@media (min-width:1001px){
+ .nums{grid-template-columns:1fr;gap:48px}
+ .nums-l{align-self:auto}
+ .nums-stick{position:static;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(40px,6vw,110px);align-items:end}
+ .nums-stick h3{margin:0}
+ .nums-stick p{max-width:520px}
+ .nums-src{grid-column:2;margin:18px 0 10px}
+ .nums-stick a.u{grid-column:2;justify-self:start}
+ .nums-r{grid-template-columns:repeat(4,1fr);gap:16px}
+ .nc{min-height:440px;justify-content:flex-start;padding:30px 28px}
+ .nc b{font-size:clamp(46px,4vw,64px);margin-top:auto;margin-bottom:6px}
+ .nc .nt{order:-1}
+ .nc p{font-size:14.5px;line-height:1.6}
+}
+@media (max-width:1000px){
+ .st-g{grid-template-columns:1fr;gap:8px}
+ .st-cmp div{grid-template-columns:1fr;gap:6px;padding:16px 0}
+ .st-cmp dd{font-size:15px}
+}
+@media (min-width:1001px){
+ .st-g .big{font-size:clamp(96px,11.5vw,200px)}
+ .nc b{margin-top:26px!important;margin-bottom:18px!important;font-size:clamp(42px,3.6vw,56px)!important;line-height:1}
+ .nc p{flex:1}
+ .nc .nm{margin-top:22px}
+ .nc{min-height:0!important}
+}
 </style>
 </head>
 <body class="sci">
