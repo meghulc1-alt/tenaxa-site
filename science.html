@@ -973,6 +973,65 @@ nav.links a[aria-current]:after{transform:scaleX(1)}
  #bar .p div{color:rgba(243,239,231,.6)}
  #bar .btn{background:var(--iv);color:var(--ink);border-color:var(--iv);height:48px;padding:0 26px}
 }
+
+/* =====================================================================
+   CRAFT PASS — one grade, rare gold, fewer labels, one big moment
+   ===================================================================== */
+:root{--mute:#6B655B}
+/* gold is reserved for the mark and the buy button */
+h1 em,h2 em,h3 em,.hero h1 em,.hero.hero-full h1 em,.ctaband .cta h2 em,.ritual2.dark h2 em,.house p em,.parents p em,.s-hero h1 em,.s-iron h2 em,.s-cta h2 em,.nums-l h3 em,.pb .pv em,.human .inner h2 em{color:inherit!important}
+.head .mono,.r2-k,.s-k .mono{color:var(--ink2)}
+.dark .head .mono,.ritual2 .r2-k{color:rgba(243,239,231,.62)}
+/* wordmark: tighter, reads as one word */
+.wm{letter-spacing:.24em;margin-right:-.24em}
+/* one button style: solid gold, ink text */
+main .btn,#bar .btn,#dr .btn,#mn .btn,.s-cta .btn,.hero.hero-full .btn.solid{background:#C9A96E!important;color:#121110!important;border-color:#C9A96E!important}
+main .btn:hover,#bar .btn:hover,#dr .btn:hover,#mn .btn:hover,.s-cta .btn:hover,.hero.hero-full .btn.solid:hover{background:#DCC08A!important;border-color:#DCC08A!important}
+/* the one big moment */
+.statement{background:var(--night);color:var(--iv);min-height:100vh;display:flex;align-items:center;position:relative;z-index:2}
+.statement .wrap{width:100%;padding-top:clamp(90px,10vw,140px);padding-bottom:clamp(90px,10vw,140px)}
+.statement .mono{color:rgba(243,239,231,.62)}
+.statement .big{font:400 clamp(110px,17vw,280px)/.86 IS;letter-spacing:-.04em;margin:clamp(22px,3vw,40px) 0 clamp(26px,3vw,44px)}
+.statement .sub{font:300 clamp(19px,1.8vw,26px)/1.45 IT;max-width:640px;color:rgba(243,239,231,.86)}
+.statement .src2{display:block;margin-top:clamp(36px,5vw,64px);font-size:10px;color:rgba(243,239,231,.45)}
+/* number deck: no index numbers, no gold card */
+.nc .ni{display:none}
+.nc.night{background:var(--night);border-color:var(--night)}
+.nc.night b{color:var(--iv)}.nc.night p{color:rgba(243,239,231,.8)}.nc.night .nm{color:rgba(243,239,231,.5)}
+.nc .nm{color:var(--ink2)}
+/* mark-based icons */
+.label .n{display:block;width:22px;height:22px;border:1px solid var(--ink);border-radius:50%;background:radial-gradient(circle,#9A7B45 0 3px,transparent 3.6px);font-size:0;margin-bottom:22px}
+.assure li:before{width:12px;height:12px;border:1px solid var(--ink);background:radial-gradient(circle,#9A7B45 0 2px,transparent 2.6px);transform:translateY(1px)}
+/* calmer shop: no boxes, mark-style choice, serif price */
+.opts{border-top:1px solid var(--ink)}
+.opt{border:0!important;border-bottom:1px solid var(--line)!important;padding:22px 0 22px 38px!important;position:relative;background:none!important}
+.opt:before{content:"";position:absolute;left:0;top:50%;width:20px;height:20px;border:1px solid rgba(18,17,16,.35);border-radius:50%;transform:translateY(-50%)}
+.opt.on:before{border-color:var(--ink);background:radial-gradient(circle,#9A7B45 0 4px,transparent 4.6px)}
+.opt .r b{font:400 28px/1 IS;letter-spacing:-.01em}
+.opt .r s{display:none}
+.opt .tagv{border:0!important;padding:0!important;color:var(--ink2)!important;background:none!important}
+.buy .tx h2{font-size:clamp(48px,5vw,72px)}
+.qty{border-color:var(--line)}
+/* one grid: shared measure for text-led sections */
+.faq,.label,.mol,.nums,.facts2{max-width:none}
+@media (max-width:700px){
+ .statement{min-height:92svh}
+ .statement .big{font-size:clamp(84px,25vw,110px)}
+ .statement .sub{font-size:18px}
+ .opt{padding:18px 0 18px 34px!important}
+ .opt .r b{font-size:24px}
+}
+@media (max-width:700px){#bar .p b{color:var(--iv)!important}}
+@media (min-width:1001px){.hero.hero-full .l{max-width:780px}}
+.ritual2.dark .r2-num{-webkit-text-stroke-color:rgba(243,239,231,.55)}.r2-num{-webkit-text-stroke-color:var(--ink2)}
+.ritual2 .r2-k{color:rgba(243,239,231,.62)!important}.not{border-color:var(--line)!important}.not .mono{color:var(--ink2)!important}
+/* science page: same rule, gold only on the buy button */
+.s-hero .mono,.s-iron .s-k .mono,.s-iron .not .mono{color:rgba(243,239,231,.62)!important}
+.s-idx a:hover{color:var(--iv)!important}
+.s-big span{color:var(--iv)!important}
+.s-iron .not{border-color:rgba(243,239,231,.25)!important}
+.s-row .mono,.s-list li:before{color:var(--ink2)!important}
+.s-list a:hover{color:var(--ink)!important}
 </style>
 </head>
 <body class="sci">
